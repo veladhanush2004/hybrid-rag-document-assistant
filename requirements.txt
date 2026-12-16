@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+python-dotenv
+qdrant-client[fastembed]
+sentence-transformers
+groq
+pypdf
